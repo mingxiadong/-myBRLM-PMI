@@ -1,0 +1,15 @@
+# 以下为待核对的默认值，按你的服务代码、网页请求和人工标注修改。
+url: http://127.0.0.1:6008/analyze
+field: file
+form: {}
+timeout: 300
+status: 200
+# 示例响应 {"data":{"faces":[{"face_id":1,"mate_type":"FASTENED"}]}}
+rows_path: data.faces
+face_key: face_id
+mate_key: mate_type
+expected: {}
+# 若真实响应符合以上示例，把上面的 expected: {} 换成以下内容（使用人工核对过的预期）：
+# expected:
+#   bracket.step:
+#     '1': FASTENED
